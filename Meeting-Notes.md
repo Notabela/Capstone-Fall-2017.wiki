@@ -59,7 +59,9 @@ There are some software already available to recognize voice. We can use it but 
 
 NOTE: If you read a scientific paper for this project, put it down in your record and show the class that 
 
+
 OTHER IDEA
+
 
 Voice - combine voice with video. 
 Face - we can easily know where the face is in a video using some readily available package 
@@ -72,6 +74,7 @@ We synchronize the voice with the face and then we analyze the face and the voic
 Based on voice and the face we can analyze what the person is saying. 
 
 In our project, assume that we have both inputs are constant.
+
 -------------------
 
 PAST PROJECTS
@@ -82,6 +85,7 @@ Shoot for 80% accuracy. Don't be too hard, unless you want to cheat. Maybe manip
 
 --------------------
 TODO
+
 1. Github or gitlab report to be linked to the course web
 2. Brainstorming presentation next monday (not graded)
 3. Start to push meeting records in your repo
