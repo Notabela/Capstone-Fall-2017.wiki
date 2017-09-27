@@ -1,5 +1,3 @@
-# Meeting Notes - 09|25
-
 **Attendees**: _Daniel, Hannah, Tarekul & Socratis_
 
 **Meeting Purpose**: _Idea Generation & Evaluation_
