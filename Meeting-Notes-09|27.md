@@ -1,4 +1,5 @@
 COMMENTS BY PROFESSOR
+
 Make sure audio and video work together side by side
 
 Remember, if you just have one picture, you neglect so much other information. 
