@@ -19,6 +19,7 @@ A system that is able to flag users on a network for malicious activity. The sof
 
 
 **IDEA 2: Intrusion System**
+
 Intrusion system to break into a network - doesn't seem feasible, discarded
 
 **IDEA 3: Best Route**
@@ -30,18 +31,22 @@ Get data from Taxi and Limousine commission. Visualize it on a map and find the 
 
 
 **IDEA 4: Voice Recognition System**
+
 Machine learning voice recognition system; where a person speaks and it analyzes and understands its voice. Then be able to identify the voice of person among other voices later on.
 
-NOTE: Professor commented that this could be a possible project to work on
+**_NOTE: Professor commented that this could be a possible project to work on_**
 
-_Suggestions by Professor:__
+**_Suggestions by Professor:_**
+
 What about a voice recognition that identifies male and female voices?
 
-PROFESSOR'S IDEA - Combine voice recognition with Security
+
+**PROFESSOR'S IDEA - Combine voice recognition with Security**
 
 Detect from voice recognition - that a person is a threat. Based on what this person is saying.
 
 MORE DETAILS:
+
 If we already know the voice of the person as a malicious individual, then we flag it as a threat. If not, then we analyze the words he's saying and then determine if the user is a threat. (Some people may say words and they are simply kidding based on the context)
 
 We collect some data and then determine whether a person is malicious or not. 
