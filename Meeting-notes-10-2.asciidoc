@@ -1,0 +1,9 @@
+With feedback from Prof and classmates during presentation, we will look at adding in 
+an additional layer of data via heat reads in conjunction with facial/voice.
+
+Determine a lie from truth, we will ask a number of questions that we already know answer.
+The number of question is TBD.
+
+We are considering a questionnaire format over interviewer to remover double bias. 
+This may preferable in order to "close out" our analysis environment. 
+
